@@ -2,6 +2,10 @@
 
 A full-stack TypeScript SaaS platform for managing digital advertisements across distributed display networks in real time.
 
+**Live demo:** [admiro-ts.vercel.app](https://admiro-ts.vercel.app)
+
+This is the TypeScript rewrite of [AdMiro](https://github.com/HemanthTenneti/AdMiro), the original JavaScript version.
+
 ## Overview
 
 AdMiroTS is built for organizations that need to create, schedule, distribute, and monitor digital advertisements across multiple screens, kiosks, and signage devices.
