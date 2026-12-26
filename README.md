@@ -2,6 +2,8 @@
 
 A full-stack TypeScript SaaS platform for managing digital advertisements across distributed display networks in real time.
 
+**Project page:** [10eti.dev/projects/admiro](https://10eti.dev/projects/admiro) by Hemanth Tenneti
+
 **Live demo:** [admiro-ts.vercel.app](https://admiro-ts.vercel.app)
 
 This is the TypeScript rewrite of [AdMiro](https://github.com/HemanthTenneti/AdMiro), the original JavaScript version.
